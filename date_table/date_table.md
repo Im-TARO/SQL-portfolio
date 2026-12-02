@@ -2,7 +2,7 @@
 
 This SQL project generates a date dimension table with date related attributes to support filtering, grouping, and sorting in reports and BI tools.  
 
-![MySQL](https://skillicons.dev/icons?i=mysql&theme=dark&perline=15)
+[![Static Badge](https://img.shields.io/badge/MySql-blue?style=for-the-badge&logo=mysql&logoColor=white)](#-date-dimension-table)
 
 ## SQL Scripts
 
